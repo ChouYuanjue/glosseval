@@ -1,0 +1,4 @@
+{"item_id": "u1", "target_term": "cell", "baseline": "stem cells", "constrained": "stem CELL"}
+{"item_id": "u2", "target_term": "银行", "baseline": "去银行取钱", "constrained": "去银行取钱"}
+{"item_id": "u3", "target_term": "bank", "baseline": "bank account", "constrained": "financial account"}
+{"item_id": "u4", "target_term": "plant", "baseline": "factory floor", "constrained": "workshop floor"}

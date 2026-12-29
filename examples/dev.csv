@@ -1,0 +1,5 @@
+dataset,language_pair,item_id,source_key,target_term,label,score,baseline,constrained
+demo,en-zh,1,bank,银行,1,0.92,She works at a branch,She works at a 银行
+demo,en-zh,2,bank,银行,0,0.40,He sat by the river,He sat by the 银行
+demo,en-zh,3,bank,银行,1,0.85,The bank opened,银行 opened
+demo,en-zh,4,bank,银行,0,0.20,River bank mud,River 银行 mud

@@ -1,0 +1,7 @@
+dataset,language_pair,item_id,source_key,target_term,label,score,baseline,constrained
+demo,en-zh,10,cell,细胞,1,0.88,Stem cell division,Stem 细胞 division
+demo,en-zh,11,cell,细胞,0,0.86,Prison cell door,Prison 细胞 door
+demo,en-zh,12,cell,细胞,1,0.72,Cell membrane,细胞 membrane
+demo,en-zh,13,cell,细胞,0,0.30,Fuel cell battery,Fuel 细胞 battery
+demo,en-zh,14,plant,工厂,1,0.91,Power plant output,Power 工厂 output
+demo,en-zh,15,plant,工厂,0,0.25,Water the plant,Water the 工厂
